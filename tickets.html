@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tickets & Preise – FORM & FILM Open Air Kino 2027</title>
+  <meta name="description" content="Familienpässe, Kinder- und Erwachsenentickets sowie Online-Reservierung für das Open Air Kino 2027.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+
+
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="index.html">
+        <img class="brand-logo" src="assets/logo.svg" alt="FORM &amp; FILM Open Air Kino Startseite" width="240" height="59">
+      </a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html">Start</a></li>
+          <li><a href="programm.html">Programm</a></li>
+          <li><a href="story.html">Geschichte</a></li>
+          <li><a href="tickets.html" aria-current="page">Tickets</a></li>
+          <li><a href="infos.html">Infos & FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="bauhaus-bar" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <span class="kicker">Eintritt &amp; Reservierung</span>
+        <h1>Tickets für Familien &amp; Entdecker</h1>
+        <p>Sichert euch eure Wiesenplätze für Samstag, den 17. Juli 2027. Kinder unter 6 Jahren als Geschwisterkinder haben freien Eintritt. Alle Tickets beinhalten die Teilnahme an der Trickfilm-Werkstatt ab 16:00 Uhr.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Unsere Ticket-Kategorien</h2>
+        <p>Wir halten unsere Preise bewusst familienfreundlich, damit ein gemeinsamer Kulturabend für alle möglich ist.</p>
+        <div class="grid-3">
+          <article class="bauhaus-card">
+            <h3>Kinder-Ticket (6–10 Jahre)</h3>
+            <p><strong>7,50 Euro</strong></p>
+            <p>Inklusive Bastelset für das eigene Daumenkino, Platz auf der Picknickwiese und Zugang zu allen Kurz- und Hauptfilmen.</p>
+          </article>
+          <article class="bauhaus-card">
+            <h3>Erwachsenen-Ticket</h3>
+            <p><strong>11,00 Euro</strong></p>
+            <p>Begleitperson auf der Picknickwiese inklusive Begrüßungsgetränk (Bio-Apfelschorle oder Mineralwasser) am Einlass.</p>
+          </article>
+          <article class="bauhaus-card">
+            <h3>Familien-Pass (2 Erw. + 2 Kinder)</h3>
+            <p><strong>32,00 Euro</strong></p>
+            <p>Unser beliebtestes Paket mit reservierter Picknick-Insel, zwei Bastelsets und einer großen Tüte Bio-Popcorn zum Teilen.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-bauhaus-pattern">
+      <div class="container booking-stack">
+        <div class="booking-panel">
+          <div class="booking-header-row">
+            <div class="booking-intro">
+              <h2>Online-Ticketreservierung</h2>
+              <p>Füllt einfach das Formular aus, um eure Tickets unverbindlich vorzumerken. Die Bezahlung erfolgt bequem an der Tageskasse vor Ort oder vorab per Überweisung.</p>
+            </div>
+            <img class="booking-corner-graphic" src="assets/tickets-familienpass.png" alt="Transparente Grafik eines geometrischen Familien-Kinotickets im Bauhaus-Stil" width="740" height="460" loading="lazy">
+          </div>
+
+          <form class="ticket-form" id="ticket-booking-form" novalidate>
+            <div class="form-group">
+              <label for="buyer-name">Vor- und Nachname (Pflichtfeld)</label>
+              <input type="text" id="buyer-name" name="buyer-name" required placeholder="z. B. Lena Musterfrau">
+            </div>
+            <div class="form-group">
+              <label for="buyer-email">E-Mail-Adresse (Pflichtfeld)</label>
+              <input type="email" id="buyer-email" name="buyer-email" required placeholder="name@beispiel.de">
+            </div>
+            <div class="form-group">
+              <label for="ticket-category">Ticket-Auswahl (Pflichtfeld)</label>
+              <select id="ticket-category" name="ticket-category" required>
+                <option value="">Bitte Kategorie wählen...</option>
+                <option value="familienpass">Familien-Pass (2 Erw. + 2 Kinder) – 32,00 Euro</option>
+                <option value="kombi-klein">Mini-Familie (1 Erw. + 1 Kind) – 18,50 Euro</option>
+                <option value="einzel-kind">Einzelticket Kind (6–10 Jahre) – 7,50 Euro</option>
+                <option value="einzel-erw">Einzelticket Erwachsene – 11,00 Euro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="ticket-count">Anzahl der gewünschten Pakete (Pflichtfeld)</label>
+              <input type="number" id="ticket-count" name="ticket-count" min="1" max="10" value="1" required>
+            </div>
+            <div class="form-group form-group--full">
+              <label for="special-notes">Wünsche (z. B. Sitzwürfel-Reservierung oder Barrierefreiheit)</label>
+              <textarea id="special-notes" name="special-notes" rows="2" placeholder="Optional: Hinweise für unser Team"></textarea>
+            </div>
+            <div class="ticket-form-footer">
+              <p class="form-note">Hinweis: Dies ist ein fiktives Studienprojekt. Es findet kein echter Ticketverkauf statt.</p>
+              <button class="btn btn-primary" type="submit">Tickets verbindlich vormerken</button>
+            </div>
+            <div class="form-feedback" id="ticket-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h2>FORM &amp; FILM 2027</h2>
+        <p>Das Familien-Open-Air-Kino im Bauhaus-Stil auf der Großen Bauhaus-Wiese im Stadtpark Hamburg. Ein Sommerabend voller Farben, Formen und Kinderfilme.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Seitenübersicht</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Startseite</a></li>
+          <li><a href="programm.html">Filmprogramm</a></li>
+          <li><a href="story.html">Unsere Geschichte</a></li>
+          <li><a href="tickets.html">Tickets sichern</a></li>
+          <li><a href="infos.html">Anfahrt &amp; FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Rechtliches &amp; Nachweise</h3>
+        <ul class="footer-links">
+          <li><a href="infos.html#impressum">Impressum</a></li>
+          <li><a href="infos.html#bildnachweis">Bildnachweis</a></li>
+        </ul>
+        <p>Hinweis: Studienprojekt der Kunstschule Wandsbek, keine offizielle Seite. 
+          <p>Alle Termine, Orte und Angaben sind fiktiv.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

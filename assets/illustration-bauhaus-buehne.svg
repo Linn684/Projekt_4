@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220" role="img" aria-label="Geometrische Bauhaus-Kinoleinwand">
+  <rect x="10" y="10" width="380" height="200" fill="#FDF6FF" stroke="#33304A" stroke-width="6"/>
+  <rect x="40" y="30" width="200" height="120" fill="#33304A"/>
+  <circle cx="270" cy="110" r="65" fill="#B8A4FF"/>
+  <polygon points="140,190 230,70 320,190" fill="#FFB8D1"/>
+  <rect x="40" y="170" width="320" height="16" fill="#33304A"/>
+</svg>
